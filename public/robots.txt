@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ihlostravel1.uz/sitemap.xml
